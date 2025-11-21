@@ -1,0 +1,5 @@
+// src/remotion/index.ts
+import { registerRoot } from 'remotion';
+import { RemotionRoot } from './remotion-root';
+
+registerRoot(RemotionRoot);
